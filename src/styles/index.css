@@ -1863,15 +1863,15 @@ h3 { font-size: 1.35rem; letter-spacing: -0.032em; line-height: 1.18; }
   position: relative;
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
-  border: 1px solid var(--line);
-  border-radius: 34px;
-  overflow: hidden;
-  background: linear-gradient(180deg, #ffffff 0%, #fbfcfc 100%);
-  box-shadow:
-    0 2px 6px rgba(10, 16, 32, 0.04),
-    0 50px 120px -60px rgba(10, 16, 32, 0.42);
+  gap: clamp(40px, 6vw, 84px);
+  align-items: start;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
+  box-shadow: none;
 }
-.contact-copy { position: relative; padding: clamp(30px, 4.2vw, 54px); }
+.contact-copy { position: relative; padding: 0; }
 .contact-title {
   margin-top: 16px;
   font-family: var(--font-display);
@@ -2019,11 +2019,9 @@ h3 { font-size: 1.35rem; letter-spacing: -0.032em; line-height: 1.18; }
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: clamp(28px, 3.6vw, 50px);
+  padding: 4px 0 0 clamp(28px, 4vw, 56px);
   border-left: 1px solid var(--line);
-  background:
-    radial-gradient(ellipse 70% 40% at 100% 0%, rgba(15, 154, 126, 0.06), transparent 60%),
-    linear-gradient(180deg, #fbfcfc 0%, #f7f9f8 100%);
+  background: transparent;
 }
 .form-head { display: flex; align-items: center; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
 .form-head > div { flex: 1; min-width: 0; }
@@ -2183,8 +2181,8 @@ h3 { font-size: 1.35rem; letter-spacing: -0.032em; line-height: 1.18; }
   .faq-inner { grid-template-columns: 1fr; }
   .faq-intro { position: static; }
 
-  .contact-panel { grid-template-columns: 1fr; }
-  .contact-form { border-left: 0; border-top: 1px solid var(--line); }
+  .contact-panel { grid-template-columns: 1fr; gap: 40px; }
+  .contact-form { padding: 40px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .global-strip { grid-template-columns: 1fr; }
   .global-map { max-width: 620px; }
 }
@@ -2260,12 +2258,12 @@ h3 { font-size: 1.35rem; letter-spacing: -0.032em; line-height: 1.18; }
   .auto-console-body p { font-size: 0.52rem; }
 
   .form-grid { grid-template-columns: 1fr; }
-  .contact-form { padding: 22px; }
-  .contact-copy { padding: 26px 20px; }
+  .contact-form { padding: 32px 0 0; }
+  .contact-copy { padding: 0; }
   .contact-facts { grid-template-columns: 1fr; }
   .contact-title { font-size: 2.1rem; }
   .form-badge { display: none; }
-  .contact-panel { border-radius: 26px; }
+  .contact-panel { gap: 32px; }
 
   .footer-cols { grid-template-columns: 1fr 1fr; }
   .cta-panel { border-radius: 26px; }
