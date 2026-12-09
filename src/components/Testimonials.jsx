@@ -1,24 +1,37 @@
 import { testimonials } from '../data/siteData.js'
-import { Quote } from './Icons.jsx'
+import { Quote, Star } from './Icons.jsx'
 
 export default function Testimonials() {
   return (
-    <section className="testimonials section" aria-label="Client testimonials">
+    <section className="section testimonials" aria-label="Client testimonials">
       <div className="container">
-        <div className="section-head center" data-reveal>
-          <span className="eyebrow">Kind Words</span>
-          <h2 className="section-title">Trusted by Growing Teams</h2>
-          <span className="title-line" />
-          <p className="section-lead">A few notes from founders and teams we've had the pleasure of building with.</p>
+        <div className="section-head split" data-reveal>
+          <div>
+            <span className="eyebrow">Kind words</span>
+            <h2>Trusted by growing teams.</h2>
+          </div>
+          <p className="section-note">
+            A few notes from the founders and operators we have had the pleasure of
+            building with over the years.
+          </p>
         </div>
 
         <div className="testimonial-grid">
           {testimonials.map((t, i) => (
-            <figure className="testimonial-card" key={t.name} data-reveal style={{ transitionDelay: `${i * 90}ms` }}>
-              <Quote size={26} className="quote-mark" />
+            <figure
+              className={`testimonial${i === 1 ? ' is-featured' : ''}`}
+              key={t.name}
+              data-reveal
+              style={{ transitionDelay: `${i * 80}ms` }}
+            >
+              <div className="testimonial-top">
+                <Quote size={24} className="quote-mark" />
+                <span className="testimonial-stars">
+                  {[0, 1, 2, 3, 4].map((s) => <Star key={s} size={12} />)}
+                </span>
+              </div>
               <blockquote>{t.quote}</blockquote>
               <figcaption>
-                <span className={`avatar tone-${t.tone}`}>{t.initials}</span>
                 <span className="person">
                   <strong>{t.name}</strong>
                   <small>{t.role}</small>

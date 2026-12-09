@@ -61,7 +61,7 @@ export default function WorkspaceScene() {
         <path d="M52 28 C64 28 66 52 52 54" stroke="#c9d8cf" strokeWidth="1.5" fill="none" strokeLinecap="round" />
         <ellipse cx="32" cy="22" rx="20" ry="4" fill="#f4f9f6" stroke="#dfeae3" strokeWidth="1.5" />
         <ellipse cx="32" cy="23" rx="17" ry="2.5" fill="#6b4423" />
-        <text x="32" y="47" fontFamily="inherit" fontSize="8.5" fontWeight="800" textAnchor="middle" fill="#161616">Ajwa<tspan fill="#ff8fa8">Tech</tspan></text>
+        <text x="32" y="47" fontFamily="'Outfit', sans-serif" fontSize="8.5" fontWeight="800" textAnchor="middle" fill="#10231c">Ajwa<tspan fill="#2fa86a">Tech</tspan></text>
         <path d="M26 14 Q28 8 26 2" stroke="#b8ccc0" strokeWidth="1.2" strokeLinecap="round" opacity="0.5" />
         <path d="M36 12 Q38 6 36 0" stroke="#b8ccc0" strokeWidth="1.2" strokeLinecap="round" opacity="0.5" />
       </svg>
@@ -110,7 +110,7 @@ export default function WorkspaceScene() {
                       </linearGradient>
                     </defs>
                     <path d="M 0 35 Q 20 40 40 26 T 80 18 T 120 8 L 120 45 L 0 45 Z" fill="url(#sceneChartGrad)" />
-                    <path d="M 0 35 Q 20 40 40 26 T 80 18 T 120 8" stroke="#ff8fa8" strokeWidth="2" strokeLinecap="round" />
+                    <path d="M 0 35 Q 20 40 40 26 T 80 18 T 120 8" stroke="#2fa86a" strokeWidth="2" strokeLinecap="round" />
                   </svg>
                 </div>
                 <div className="chart-box">
@@ -129,7 +129,7 @@ export default function WorkspaceScene() {
 
       {/* Pen cup */}
       <svg className="desk-prop prop-pencup" viewBox="0 0 50 85" fill="none">
-        <line x1="20" y1="40" x2="14" y2="6" stroke="#ff8fa8" strokeWidth="4" strokeLinecap="round" />
+        <line x1="20" y1="40" x2="14" y2="6" stroke="#2fa86a" strokeWidth="4" strokeLinecap="round" />
         <line x1="28" y1="40" x2="30" y2="10" stroke="#10202e" strokeWidth="4.5" strokeLinecap="round" />
         <line x1="34" y1="40" x2="40" y2="14" stroke="#9fb3a8" strokeWidth="3.5" strokeLinecap="round" />
         <rect x="10" y="35" width="32" height="46" rx="4" fill="#fff" stroke="#dfeae3" strokeWidth="1.5" />
@@ -138,13 +138,13 @@ export default function WorkspaceScene() {
 
       {/* Books */}
       <svg className="desk-prop prop-books" viewBox="0 0 135 50" fill="none">
-        <rect x="10" y="26" width="118" height="18" rx="2" fill="#161616" />
+        <rect x="10" y="26" width="118" height="18" rx="2" fill="#10231c" />
         <rect x="22" y="29" width="103" height="12" fill="#fff" />
         <line x1="24" y1="33" x2="123" y2="33" stroke="#eef4f0" strokeWidth="1" />
         <line x1="24" y1="37" x2="123" y2="37" stroke="#eef4f0" strokeWidth="1" />
         <rect x="18" y="10" width="102" height="16" rx="2" fill="#fff" stroke="#dfeae3" strokeWidth="1.2" />
         <rect x="28" y="13" width="90" height="10" fill="#f4f9f6" />
-        <path d="M105 10 V22 L109 19 L113 22 V10 Z" fill="#ff8fa8" />
+        <path d="M105 10 V22 L109 19 L113 22 V10 Z" fill="#2fa86a" />
       </svg>
     </div>
   )
