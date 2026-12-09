@@ -40,35 +40,43 @@ export default function WorldMap() {
   }, [])
 
   return (
-    <div className="map-frame">
-      <svg
-        viewBox={compact ? MOBILE_VIEW : `0 0 ${WIDTH} ${HEIGHT}`}
-        role="img"
-        aria-label="World map highlighting India, Bahrain and Saudi Arabia"
-      >
-        <path className="map-graticule" d={graticule} />
-        <g>
-          {countries.map((country, i) => (
-            <path
-              key={country.id ?? i}
-              d={country.d}
-              className={country.active ? 'map-country active' : 'map-country'}
-            />
-          ))}
-        </g>
-        {pins.map((pin) => {
-          const [x, y] = pin.point
-          return (
-            <g key={pin.name}>
-              <circle className="map-pulse" cx={x} cy={y} r="6" />
-              <circle className="map-dot" cx={x} cy={y} r="5" />
-              <text x={x + pin.dx} y={y + pin.dy} textAnchor={pin.anchor} className="map-label">
-                {pin.name}
-              </text>
-            </g>
-          )
-        })}
-      </svg>
+    <div className="map-block">
+      <div className="map-head">
+        <span className="eyebrow">WHERE WE WORK</span>
+        <h3>Projects across the map</h3>
+        <p>India · Bahrain · Saudi Arabia</p>
+      </div>
+
+      <div className="map-frame">
+        <svg
+          viewBox={compact ? MOBILE_VIEW : `0 0 ${WIDTH} ${HEIGHT}`}
+          role="img"
+          aria-label="World map highlighting India, Bahrain and Saudi Arabia"
+        >
+          <path className="map-graticule" d={graticule} />
+          <g>
+            {countries.map((country, i) => (
+              <path
+                key={country.id ?? i}
+                d={country.d}
+                className={country.active ? 'map-country active' : 'map-country'}
+              />
+            ))}
+          </g>
+          {pins.map((pin) => {
+            const [x, y] = pin.point
+            return (
+              <g key={pin.name}>
+                <circle className="map-pulse" cx={x} cy={y} r="6" />
+                <circle className="map-dot" cx={x} cy={y} r="5" />
+                <text x={x + pin.dx} y={y + pin.dy} textAnchor={pin.anchor} className="map-label">
+                  {pin.name}
+                </text>
+              </g>
+            )
+          })}
+        </svg>
+      </div>
     </div>
   )
 }

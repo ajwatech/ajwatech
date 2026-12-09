@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Search, ArrowRight, Globe, Rocket, Mail, Wallet, Command } from './Icons.jsx'
+import { Search, ArrowRight, Globe, Sliders, Rocket, Mail, Wallet, Command } from './Icons.jsx'
 
 export default function CommandPalette({ open, onClose, onStartProject }) {
   const [query, setQuery] = useState('')
@@ -12,6 +12,8 @@ export default function CommandPalette({ open, onClose, onStartProject }) {
       { group: 'Actions', label: 'Start a project', hint: 'Open the project builder', icon: Rocket, run: () => { onClose(); onStartProject() } },
       { group: 'Actions', label: 'Email the studio', hint: 'contact@ajwatech.com', icon: Mail, run: () => { onClose(); window.location.href = 'mailto:contact@ajwatech.com' } },
       { group: 'Navigate', label: 'Services', hint: 'What we build', icon: Globe, run: go('#services') },
+      { group: 'Navigate', label: 'Automations', hint: 'Automation engine', icon: Sliders, run: go('#automations') },
+      { group: 'Navigate', label: 'Work', hint: 'Case studies', icon: Globe, run: go('#work') },
       { group: 'Navigate', label: 'Estimator', hint: 'Instant pricing', icon: Wallet, run: go('#pricing') },
       { group: 'Navigate', label: 'Care plans', hint: 'Monthly support', icon: Wallet, run: go('#plans') },
       { group: 'Navigate', label: 'FAQ', hint: 'Common questions', icon: Search, run: go('#faq') },

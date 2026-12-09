@@ -1,30 +1,29 @@
-import { clients, workProjects } from '../data/siteData.js'
+import { clients } from '../data/siteData.js'
+import { Check } from './Icons.jsx'
 import WorldMap from './WorldMap.jsx'
 
-const logos = [
-  ...clients,
-  ...workProjects.slice(0, 5).map((p) => p.title),
-]
-
-const loop = [...logos, ...logos]
+const loop = [...clients, ...clients]
 
 export default function TrustedBy() {
   return (
-    <section className="trusted" id="clients" aria-labelledby="trusted-title">
+    <section className="clients section" id="clients" aria-labelledby="clients-title">
       <div className="container">
-        <p className="trusted-label" id="trusted-title">
-          Trusted by ambitious teams in India, Bahrain &amp; Saudi Arabia
-        </p>
+        <div className="section-head">
+          <span className="eyebrow">OUR CLIENTS</span>
+          <h2 id="clients-title">Trusted Across Borders</h2>
+          <p>A few of the teams we're proud to build for.</p>
+        </div>
       </div>
 
-      <div className="logo-marquee" aria-hidden="true">
-        <div className="logo-track">
+      <div className="client-marquee" aria-label="Our clients">
+        <div className="client-track">
           {[0, 1].map((copy) => (
-            <div className="logo-group" key={copy}>
+            <div className="client-group" key={copy} aria-hidden={copy === 1}>
               {loop.map((name, i) => (
-                <span className="logo-item" key={`${copy}-${name}-${i}`}>
-                  {name}
-                </span>
+                <article className="client-card" key={`${copy}-${name}-${i}`}>
+                  <span className="client-check" aria-hidden="true"><Check size={18} /></span>
+                  <h3>{name}</h3>
+                </article>
               ))}
             </div>
           ))}
@@ -32,24 +31,7 @@ export default function TrustedBy() {
       </div>
 
       <div className="container">
-        <div className="global-strip" data-reveal>
-          <div className="global-copy">
-            <span className="eyebrow">Global reach</span>
-            <h2>Built in India.<br />Trusted across borders.</h2>
-            <p>
-              A remote-first studio working with founders and teams across South Asia
-              and the Gulf — same senior people, same calm process, wherever you are.
-            </p>
-            <div className="global-tags">
-              <span>India</span>
-              <span>Bahrain</span>
-              <span>Saudi Arabia</span>
-            </div>
-          </div>
-          <div className="global-map">
-            <WorldMap />
-          </div>
-        </div>
+        <WorldMap />
       </div>
     </section>
   )

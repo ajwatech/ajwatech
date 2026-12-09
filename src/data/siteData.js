@@ -1,10 +1,11 @@
 import {
-  Globe, Sliders, Cpu, Message, Bulb, Hammer, Rocket, Users, Clock, Smartphone,
+  Globe, Sliders, Cpu, Message, Bulb, Hammer, Rocket, Users, Clock,
+  Database, Bell, Wallet, Layers, Zap, Shield, Smartphone,
 } from '../components/Icons.jsx'
 
 export const navLinks = [
   { label: 'Services', href: '#services' },
-  { label: 'Process', href: '#process' },
+  { label: 'Work', href: '#work' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -17,10 +18,10 @@ export const clients = [
 ]
 
 export const processSteps = [
-  { id: 'discuss', number: '01', title: 'Discuss', desc: 'Share your requirements', icon: Message, tone: 'blue' },
-  { id: 'plan', number: '02', title: 'Plan', desc: 'We design the best solution', icon: Bulb, tone: 'green' },
-  { id: 'build', number: '03', title: 'Build', desc: 'We develop & test', icon: Hammer, tone: 'purple' },
-  { id: 'launch', number: '04', title: 'Launch', desc: 'Get your solution and grow', icon: Rocket, tone: 'orange' },
+  { number: '01', title: 'Discuss', desc: 'Share your requirements', icon: Message, tone: 'blue' },
+  { number: '02', title: 'Plan', desc: 'We design the best solution', icon: Bulb, tone: 'green' },
+  { number: '03', title: 'Build', desc: 'We develop & test', icon: Hammer, tone: 'purple' },
+  { number: '04', title: 'Launch', desc: 'Get your solution and grow', icon: Rocket, tone: 'orange' },
 ]
 
 export const services = [
@@ -68,6 +69,16 @@ export const stats = [
   { value: 30, suffix: '+', label: 'Automations built', icon: Cpu },
   { value: 98, suffix: '%', label: 'Client satisfaction', icon: Users },
   { value: 24, suffix: 'h', label: 'Detailed quotes', icon: Clock },
+]
+
+/** Interactive automation pipeline shown in the Automations section. */
+export const automationNodes = [
+  { id: 'trigger', label: 'Form / Trigger', icon: Zap, tone: 'blue', desc: 'A new lead, order or message arrives from your website, app, WhatsApp or inbox.' },
+  { id: 'validate', label: 'Validate & Enrich', icon: Shield, tone: 'teal', desc: 'Incoming data is checked, cleaned and completed with the details your team needs.' },
+  { id: 'store', label: 'CRM / Database', icon: Database, tone: 'green', desc: 'Clean, structured records are stored in your CRM, Notion or database.' },
+  { id: 'notify', label: 'Notify Team', icon: Bell, tone: 'orange', desc: 'The right person is alerted on Slack, email or WhatsApp — instantly.' },
+  { id: 'sync', label: 'Sync Systems', icon: Layers, tone: 'violet', desc: 'Invoices, sheets and tools stay in perfect sync with zero manual entry.' },
+  { id: 'report', label: 'Auto Reports', icon: Wallet, tone: 'amber', desc: 'Weekly performance reports are generated and delivered on autopilot.' },
 ]
 
 export const workProjects = [
@@ -179,6 +190,12 @@ export const faqs = [
   { q: 'Who owns the code and the accounts?', a: 'You do, always. Everything is built on your accounts and handed over with full ownership and documentation.' },
   { q: 'Do you offer ongoing support?', a: 'Yes. Our monthly care plans cover updates, monitoring, fixes and small changes so your product keeps performing long after launch.' },
   { q: 'How do we get started?', a: 'Use the project builder or send a brief and we will reply within 24 hours with a clear plan and a detailed quote.' },
+]
+
+export const testimonials = [
+  { quote: 'AjwaTech turned our rough idea into a beautiful, fast website in under two weeks. The whole process felt calm and clear — exactly what we needed as a new startup.', name: 'Sarah Mitchell', role: 'Founder, Bloom Studio', initials: 'SM', tone: 'mint' },
+  { quote: 'Their automation saved our team around 15 hours a week. Everything just works in the background now. Professional, responsive and genuinely a pleasure to work with.', name: 'David Okafor', role: 'Operations Lead, Nexa Supply', initials: 'DO', tone: 'blue' },
+  { quote: 'The CRM they built fits our sales process perfectly, and the Android app our clients use daily has been flawless. Communication was excellent from start to finish.', name: 'Priya Raman', role: 'CEO, Northlane Consulting', initials: 'PR', tone: 'violet' },
 ]
 
 export const technologies = [
